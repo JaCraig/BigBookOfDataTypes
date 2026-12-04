@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="7.0.1"></a>
+## [7.0.1](https://www.github.com/JaCraig/BigBookOfDataTypes/releases/tag/v7.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([c908fd8](https://www.github.com/JaCraig/BigBookOfDataTypes/commit/c908fd8db9c9af8ee045c6ef4822c82df4d17276))
+
+### Other
+
+* Merge pull request #486 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([7510748](https://www.github.com/JaCraig/BigBookOfDataTypes/commit/7510748fe421847ce625ce4ef7840363b9841674))
+* Change Dependabot workflow trigger to pull_request ([bc8ca99](https://www.github.com/JaCraig/BigBookOfDataTypes/commit/bc8ca994c51d0e9bf90f09ae763dc07be096dd5b))
+
 <a name="7.0.0"></a>
 ## [7.0.0](https://www.github.com/JaCraig/BigBookOfDataTypes/releases/tag/v7.0.0) (2026-11-12)
 
