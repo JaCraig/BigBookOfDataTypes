@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="BigBook_Trie_2" data-uid="BigBook.Trie`2" class="text-break">
-Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L50"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class Trie&lt;TObject, TReturn&gt;</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L50"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -168,11 +175,11 @@ Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" titl
 </h2>
 
 
-  <a id="BigBook_Trie_2__ctor_" data-uid="BigBook.Trie`2.#ctor*"></a>
+  <a id="BigBook_Trie_2__ctor_" data-uid="BigBook.Trie`2.#ctor*" data-overload></a>
 
   <h3 id="BigBook_Trie_2__ctor" data-uid="BigBook.Trie`2.#ctor">
-  Trie()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L55"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Trie()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L55"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="BigBook.Trie-2.html">Trie&lt;TObject, TReturn&gt;</a> class.</p>
@@ -199,11 +206,11 @@ Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" titl
 </h2>
 
 
-  <a id="BigBook_Trie_2_Add_" data-uid="BigBook.Trie`2.Add*"></a>
+  <a id="BigBook_Trie_2_Add_" data-uid="BigBook.Trie`2.Add*" data-overload></a>
 
   <h3 id="BigBook_Trie_2_Add_System_Collections_Generic_IEnumerable__0___1_" data-uid="BigBook.Trie`2.Add(System.Collections.Generic.IEnumerable{`0},`1)">
-  Add(IEnumerable&lt;TObject&gt;, TReturn)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L71"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Add(IEnumerable&lt;TObject&gt;, TReturn)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L71"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Adds the specified &quot;word&quot;.</p>
@@ -240,11 +247,11 @@ Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" titl
 
 
 
-  <a id="BigBook_Trie_2_Build_" data-uid="BigBook.Trie`2.Build*"></a>
+  <a id="BigBook_Trie_2_Build_" data-uid="BigBook.Trie`2.Build*" data-overload></a>
 
   <h3 id="BigBook_Trie_2_Build" data-uid="BigBook.Trie`2.Build">
-  Build()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L89"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Build()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L89"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Builds this instance.</p>
@@ -272,128 +279,11 @@ Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" titl
 
 
 
-  <a id="BigBook_Trie_2_FindAll_" data-uid="BigBook.Trie`2.FindAll*"></a>
-
-  <h3 id="BigBook_Trie_2_FindAll_System_Collections_Generic_List__0__" data-uid="BigBook.Trie`2.FindAll(System.Collections.Generic.List{`0})">
-  FindAll(List&lt;TObject&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L148"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Finds all added words in the text.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public IEnumerable&lt;TReturn&gt; FindAll(List&lt;TObject&gt; text)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TObject&gt;</dt>
-    <dd><p>The text to search in.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;TReturn&gt;</dt>
-    <dd><p>The values that were added for the found words.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="BigBook_Trie_2_FindAll_" data-uid="BigBook.Trie`2.FindAll*"></a>
-
-  <h3 id="BigBook_Trie_2_FindAll_System_ReadOnlySpan__0__" data-uid="BigBook.Trie`2.FindAll(System.ReadOnlySpan{`0})">
-  FindAll(ReadOnlySpan&lt;TObject&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L202"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Finds all added words in the text.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public IEnumerable&lt;TReturn&gt; FindAll(ReadOnlySpan&lt;TObject&gt; text)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;TObject&gt;</dt>
-    <dd><p>The text to search in.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;TReturn&gt;</dt>
-    <dd><p>The values that were added for the found words.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="BigBook_Trie_2_FindAll_" data-uid="BigBook.Trie`2.FindAll*"></a>
-
-  <h3 id="BigBook_Trie_2_FindAll_System_Span__0__" data-uid="BigBook.Trie`2.FindAll(System.Span{`0})">
-  FindAll(Span&lt;TObject&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L174"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Finds all added words in the text.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public IEnumerable&lt;TReturn&gt; FindAll(Span&lt;TObject&gt; text)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.span-1">Span</a>&lt;TObject&gt;</dt>
-    <dd><p>The text to search in.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;TReturn&gt;</dt>
-    <dd><p>The values that were added for the found words.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="BigBook_Trie_2_FindAll_" data-uid="BigBook.Trie`2.FindAll*"></a>
+  <a id="BigBook_Trie_2_FindAll_" data-uid="BigBook.Trie`2.FindAll*" data-overload></a>
 
   <h3 id="BigBook_Trie_2_FindAll__0___" data-uid="BigBook.Trie`2.FindAll(`0[])">
-  FindAll(TObject[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L122"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindAll(TObject[])</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L122"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Finds all added words in the text.</p>
@@ -428,11 +318,167 @@ Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" titl
 
 
 
-  <a id="BigBook_Trie_2_FindAny_" data-uid="BigBook.Trie`2.FindAny*"></a>
+  <a id="BigBook_Trie_2_FindAll_" data-uid="BigBook.Trie`2.FindAll*" data-overload></a>
+
+  <h3 id="BigBook_Trie_2_FindAll_System_Collections_Generic_List__0__" data-uid="BigBook.Trie`2.FindAll(System.Collections.Generic.List{`0})">
+    <span dir="auto">FindAll(List&lt;TObject&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L148"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Finds all added words in the text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IEnumerable&lt;TReturn&gt; FindAll(List&lt;TObject&gt; text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TObject&gt;</dt>
+    <dd><p>The text to search in.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;TReturn&gt;</dt>
+    <dd><p>The values that were added for the found words.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BigBook_Trie_2_FindAll_" data-uid="BigBook.Trie`2.FindAll*" data-overload></a>
+
+  <h3 id="BigBook_Trie_2_FindAll_System_ReadOnlySpan__0__" data-uid="BigBook.Trie`2.FindAll(System.ReadOnlySpan{`0})">
+    <span dir="auto">FindAll(ReadOnlySpan&lt;TObject&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L202"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Finds all added words in the text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IEnumerable&lt;TReturn&gt; FindAll(ReadOnlySpan&lt;TObject&gt; text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;TObject&gt;</dt>
+    <dd><p>The text to search in.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;TReturn&gt;</dt>
+    <dd><p>The values that were added for the found words.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BigBook_Trie_2_FindAll_" data-uid="BigBook.Trie`2.FindAll*" data-overload></a>
+
+  <h3 id="BigBook_Trie_2_FindAll_System_Span__0__" data-uid="BigBook.Trie`2.FindAll(System.Span{`0})">
+    <span dir="auto">FindAll(Span&lt;TObject&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L174"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Finds all added words in the text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IEnumerable&lt;TReturn&gt; FindAll(Span&lt;TObject&gt; text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.span-1">Span</a>&lt;TObject&gt;</dt>
+    <dd><p>The text to search in.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;TReturn&gt;</dt>
+    <dd><p>The values that were added for the found words.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BigBook_Trie_2_FindAny_" data-uid="BigBook.Trie`2.FindAny*" data-overload></a>
+
+  <h3 id="BigBook_Trie_2_FindAny__0___" data-uid="BigBook.Trie`2.FindAny(`0[])">
+    <span dir="auto">FindAny(TObject[])</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L321"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Finds the first added word in the text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TReturn FindAny(TObject[] text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> TObject[]</dt>
+    <dd><p>The text.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">TReturn</span></dt>
+    <dd><p>The first value that was found. The default value is returned if nothing is found.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BigBook_Trie_2_FindAny_" data-uid="BigBook.Trie`2.FindAny*" data-overload></a>
 
   <h3 id="BigBook_Trie_2_FindAny_System_Collections_Generic_List__0__" data-uid="BigBook.Trie`2.FindAny(System.Collections.Generic.List{`0})">
-  FindAny(List&lt;TObject&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L292"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindAny(List&lt;TObject&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L292"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Finds the first added word in the text.</p>
@@ -467,11 +513,11 @@ Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" titl
 
 
 
-  <a id="BigBook_Trie_2_FindAny_" data-uid="BigBook.Trie`2.FindAny*"></a>
+  <a id="BigBook_Trie_2_FindAny_" data-uid="BigBook.Trie`2.FindAny*" data-overload></a>
 
   <h3 id="BigBook_Trie_2_FindAny_System_ReadOnlySpan__0__" data-uid="BigBook.Trie`2.FindAny(System.ReadOnlySpan{`0})">
-  FindAny(ReadOnlySpan&lt;TObject&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L262"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindAny(ReadOnlySpan&lt;TObject&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L262"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Finds the first added word in the text.</p>
@@ -506,11 +552,11 @@ Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" titl
 
 
 
-  <a id="BigBook_Trie_2_FindAny_" data-uid="BigBook.Trie`2.FindAny*"></a>
+  <a id="BigBook_Trie_2_FindAny_" data-uid="BigBook.Trie`2.FindAny*" data-overload></a>
 
   <h3 id="BigBook_Trie_2_FindAny_System_Span__0__" data-uid="BigBook.Trie`2.FindAny(System.Span{`0})">
-  FindAny(Span&lt;TObject&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L232"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FindAny(Span&lt;TObject&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L232"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Finds the first added word in the text.</p>
@@ -524,45 +570,6 @@ Class Trie&lt;TObject, TReturn&gt;  <a class="header-action link-secondary" titl
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.span-1">Span</a>&lt;TObject&gt;</dt>
-    <dd><p>The text.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><span class="xref">TReturn</span></dt>
-    <dd><p>The first value that was found. The default value is returned if nothing is found.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="BigBook_Trie_2_FindAny_" data-uid="BigBook.Trie`2.FindAny*"></a>
-
-  <h3 id="BigBook_Trie_2_FindAny__0___" data-uid="BigBook.Trie`2.FindAny(`0[])">
-  FindAny(TObject[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/BigBookOfDataTypes/blob/master/BigBook/Trie.cs/#L321"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Finds the first added word in the text.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public TReturn FindAny(TObject[] text)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>text</code> TObject[]</dt>
     <dd><p>The text.</p>
 </dd>
   </dl>
